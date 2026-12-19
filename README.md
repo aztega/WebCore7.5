@@ -1,5 +1,10 @@
-# Layout design using grid and swiper js
+# WebCore 7.5 — Grid & Swiper Layout
 
-## built with html and css with swiper js
+A responsive layout using CSS grid and Swiper.js.
 
-https://aztega.github.io/WebCore7.5/
+**Live site:** https://aztega.github.io/WebCore7.5/
+
+## Built with
+- HTML
+- CSS (grid)
+- Swiper.js
